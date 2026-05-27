@@ -1,0 +1,1 @@
+# config_waybar_arch
